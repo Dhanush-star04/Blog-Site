@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/Blog-Site/static/css/main.9dc708f7.css",
+    "main.js": "/Blog-Site/static/js/main.c3949417.js",
+    "static/media/p2.png": "/Blog-Site/static/media/p2.fe29064f598a795ef837.png",
+    "static/media/Blog Website Design.jpg": "/Blog-Site/static/media/Blog Website Design.b09e95369c086c838e85.jpg",
+    "static/media/p3.png": "/Blog-Site/static/media/p3.79a75681916a3f712ea0.png",
+    "static/media/blogImage.png": "/Blog-Site/static/media/blogImage.1a832b715671e86c1f99.png",
+    "static/media/p1.jpg": "/Blog-Site/static/media/p1.09e573913e1281f9e2e9.jpg",
+    "static/media/physics.png": "/Blog-Site/static/media/physics.86c8d9eba03e29814d2a.png",
+    "static/media/data-server.png": "/Blog-Site/static/media/data-server.ee5fb999cd1c377c1a49.png",
+    "static/media/node-js.png": "/Blog-Site/static/media/node-js.e328955d6bbbf3ebc72b.png",
+    "static/media/html.png": "/Blog-Site/static/media/html.6e930594286d8afe4c79.png",
+    "static/media/css-3.png": "/Blog-Site/static/media/css-3.463e319bad8e0edf1ef7.png",
+    "static/media/js.png": "/Blog-Site/static/media/js.3dfb665e058d08c99f28.png",
+    "index.html": "/Blog-Site/index.html",
+    "main.9dc708f7.css.map": "/Blog-Site/static/css/main.9dc708f7.css.map",
+    "main.c3949417.js.map": "/Blog-Site/static/js/main.c3949417.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9dc708f7.css",
+    "static/js/main.c3949417.js"
+  ]
+}
