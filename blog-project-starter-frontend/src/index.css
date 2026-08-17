@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  font-size: 16px;
+  background-color: #0f0f0f;
+  padding: 20px;
+}
